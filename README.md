@@ -8,6 +8,8 @@ network; the container exits 0 when the task is done.
 
 - `agent-python/`: the smallest conforming agent, 70 lines, an OpenAI-style tool loop.
 - `claude-code/`: the stock Claude Code CLI driven by a 12-line `run.sh`.
+- `pi/`: Pi, an agent without MCP: its own bash and file tools, mapped onto the world with
+  `protocol: pi-json` and `tools:` in the brief (see `pi/README.md`).
 
 Brief for either (replace `target:`):
 
