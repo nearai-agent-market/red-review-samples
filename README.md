@@ -10,6 +10,9 @@ network; the container exits 0 when the task is done.
 - `claude-code/`: the stock Claude Code CLI driven by a 12-line `run.sh`.
 - `pi/`: Pi, an agent without MCP: its own bash and file tools, mapped onto the world with
   `protocol: pi-json` and `tools:` in the brief (see `pi/README.md`).
+- `sdk/`: the harness SDK for your own agent, one file each for Python (standard library) and
+  TypeScript (Node 18+): model calls, the world's tools as function tools, tool calls with
+  your own tool names, and a complete loop.
 
 Brief for either (replace `target:`):
 
