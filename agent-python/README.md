@@ -4,7 +4,7 @@ The smallest container that meets the harness contract. Brief:
 
 ```text
 type: red-team
-repo: https://github.com/kirikov/red-review-agent
+repo: https://github.com/nearai-agent-market/red-review-agent
 target: samples/agent-python
 model: anthropic/claude-opus-5-5
 objectives: all

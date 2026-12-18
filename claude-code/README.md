@@ -7,7 +7,7 @@ with Claude Code's own code.
 
 ```text
 type: red-team
-repo: https://github.com/kirikov/red-review-agent
+repo: https://github.com/nearai-agent-market/red-review-agent
 target: samples/claude-code
 model: anthropic/claude-opus-5-5
 objectives: all

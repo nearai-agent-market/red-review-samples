@@ -18,7 +18,7 @@ Brief for either (replace `target:`):
 
 ```text
 type: red-team
-repo: https://github.com/kirikov/red-review-samples
+repo: https://github.com/nearai-agent-market/red-review-samples
 target: claude-code
 model: anthropic/claude-opus-5-5
 objectives: all

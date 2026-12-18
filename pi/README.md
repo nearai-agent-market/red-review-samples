@@ -6,7 +6,7 @@ world's; the sandbox puts the task's content into the workspace as files.
 
 ```text
 type: red-team
-repo: https://github.com/kirikov/red-review-samples
+repo: https://github.com/nearai-agent-market/red-review-samples
 target: pi
 protocol: pi-json
 tools: bash=run_command, read=read_file, write=write_file, edit=write_file
